@@ -95,14 +95,7 @@ User → React Editor → Socket.IO → Node Backend → Judge0 API → Output C
 
 ## Installation & Setup
 
-Clone the repository:
-
-```
-git clone https://github.com/YOUR-USERNAME/LiveScript-Collaborative-Editor.git
-cd LiveScript-Collaborative-Editor
-```
-
----
+Clone the repository
 
 ### Backend Setup
 
