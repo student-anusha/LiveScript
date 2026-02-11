@@ -27,6 +27,7 @@ This project demonstrates full-stack engineering concepts including socket commu
 * Instant editor updates across sessions
 
 ![image alt](https://github.com/student-anusha/LiveScript/blob/e65158b1587c7a0003b58dfe1513a2d3ebe7485c/Screenshot%202026-02-11%20201335.png)
+![image alt](https://github.com/student-anusha/LiveScript/blob/6b8daf2b9bd76b830a4e64e634b32e9f888f24e1/Screenshot%202026-02-11%20180423.png)
 ### Multi-Language Code Execution
 
 * JavaScript
